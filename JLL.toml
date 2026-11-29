@@ -1,4 +1,4 @@
-version = "14.2.0"
+version = "14.2.1"
 format_version = "1.0"
 name = "GCCBootstrapManual"
 julia_compat = "1.6"
@@ -6,17 +6,17 @@ platform_augmentation_code = ""
 
 [[builds]]
 name = "GCCBootstrapManual"
-platform = "x86_64-linux-gnu-target_arch+x86_64-target_os+macos-target_os_version+20.0.0"
+platform = "x86_64-linux-gnu-target_arch+x86_64-target_os+macos-target_os_version+14.0.0"
 deps = []
 lazy = "false"
 src_version = "14.2.0"
 
     [builds.artifact]
-    treehash = "sha1:8d5a3cd276cf85b1b90e9403862fdfdee6f75b74"
+    treehash = "sha1:7857fbe602a88973ae82c27ee502dfff3c1f2531"
 
         [[builds.artifact.download_sources]]
-        tarball_hash = "sha256:d236d9a43b1ce7331827115ae415fe360174312c90041f984d586a34dc81a112"
-        url = "https://github.com/JuliaBinaryWrappers/GCCBootstrapManual_jll.jl/releases/download/GCCBootstrapManual-v14.2.0/GCCBootstrapManual.v14.2.0.x86_64-linux-gnu-target_arch+x86_64-target_os+macos-target_os_version+20.0.0.tar.gz"
+        tarball_hash = "sha256:35a7934ab4665e8dce1f9d40a15cdde57980ed0c0124dc8b1547e88d8223fc5c"
+        url = "https://github.com/JuliaBinaryWrappers/GCCBootstrapManual_jll.jl/releases/download/GCCBootstrapManual-v14.2.1/GCCBootstrapManual.v14.2.1.x86_64-linux-gnu-target_arch+x86_64-target_os+macos-target_os_version+14.0.0.tar.gz"
 
     [[builds.licenses]]
     filename = "COPYING"
@@ -68,27 +68,27 @@ src_version = "14.2.0"
     type = "file"
     name = "bindir"
     [[builds.products]]
-    path = "bin/x86_64-apple-darwin20-gcc"
+    path = "bin/x86_64-apple-darwin14-gcc"
     type = "executable"
     name = "gcc"
     [[builds.products]]
-    path = "bin/x86_64-apple-darwin20-g++"
+    path = "bin/x86_64-apple-darwin14-g++"
     type = "executable"
     name = "gxx"
 
     [builds.auxilliary_artifacts.extract_log]
-    treehash = "sha1:d0d9d72599b58b985abc6405535d6263f4aeffb4"
+    treehash = "sha1:8fa6dab66907917770e66caa0b0b50dbda046f7a"
 
         [[builds.auxilliary_artifacts.extract_log.download_sources]]
-        tarball_hash = "sha256:fff99db75a532b8dcd338b40bf496de59025d52e282db6e305154adecb249e95"
-        url = "https://github.com/JuliaBinaryWrappers/GCCBootstrapManual_jll.jl/releases/download/GCCBootstrapManual-v14.2.0/GCCBootstrapManual-extract_log.v14.2.0.x86_64-linux-gnu-target_arch+x86_64-target_os+macos-target_os_version+20.0.0.tar.gz"
+        tarball_hash = "sha256:6848fe6eefbcae18856561d9d8ce4db7522d9a2390e8bf02906f81c83904b954"
+        url = "https://github.com/JuliaBinaryWrappers/GCCBootstrapManual_jll.jl/releases/download/GCCBootstrapManual-v14.2.1/GCCBootstrapManual-extract_log.v14.2.1.x86_64-linux-gnu-target_arch+x86_64-target_os+macos-target_os_version+14.0.0.tar.gz"
 
     [builds.auxilliary_artifacts.build_log]
-    treehash = "sha1:9d626a7bc399a14b62f7964c9840beb380e80139"
+    treehash = "sha1:0d68194b06d37d478635cd2a63cf1d4894c386fe"
 
         [[builds.auxilliary_artifacts.build_log.download_sources]]
-        tarball_hash = "sha256:3d91dada6848f84613af3cce5cc634ef6e84db36a520830a2c2a1c1fb15449e4"
-        url = "https://github.com/JuliaBinaryWrappers/GCCBootstrapManual_jll.jl/releases/download/GCCBootstrapManual-v14.2.0/GCCBootstrapManual-build_log.v14.2.0.x86_64-linux-gnu-target_arch+x86_64-target_os+macos-target_os_version+20.0.0.tar.gz"
+        tarball_hash = "sha256:65672f0cd1799586b30dd36e425d75dd3d785569c8fb3d508913122d7b0d227c"
+        url = "https://github.com/JuliaBinaryWrappers/GCCBootstrapManual_jll.jl/releases/download/GCCBootstrapManual-v14.2.1/GCCBootstrapManual-build_log.v14.2.1.x86_64-linux-gnu-target_arch+x86_64-target_os+macos-target_os_version+14.0.0.tar.gz"
 
     [[builds.sources]]
     treehash = "sha1:718f71ed32f37f63ae8504f17e495234947db7e9"
@@ -107,7 +107,7 @@ src_version = "14.2.0"
     url = "https://mirrors.kernel.org/gnu/gmp/gmp-6.2.1.tar.xz"
     [[builds.sources]]
     treehash = "sha1:439924a22046c39af298c1e18770338efc597578"
-    url = "/cache/build/yggy-amdci7-2/julialang/yggdrasil/G/GCCBootstrapManual/bundled/patches"
+    url = "/cache/build/yggy-amdci7-6/julialang/yggdrasil/G/GCCBootstrapManual/bundled/patches"
 
     [builds.callback_defs]
 [[builds]]
@@ -118,11 +118,11 @@ lazy = "false"
 src_version = "14.2.0"
 
     [builds.artifact]
-    treehash = "sha1:35a111befca21f5c455af2f11c281506f3dda5ec"
+    treehash = "sha1:79dfae8332efb9b0e66ef673e774452cc31a83a7"
 
         [[builds.artifact.download_sources]]
-        tarball_hash = "sha256:2ba75f7f7f52338523c6c9f2cd9749aabc4da39a30aa8d923e23eb58f17c0144"
-        url = "https://github.com/JuliaBinaryWrappers/GCCBootstrapManual_jll.jl/releases/download/GCCBootstrapManual-v14.2.0/GCCBootstrapManual.v14.2.0.x86_64-linux-gnu-target_arch+aarch64-target_os+macos-target_os_version+20.0.0.tar.gz"
+        tarball_hash = "sha256:311ebb38fff854109b8c225d201a82f4d5c123237e4e0f1eec3a6e91f9abd11d"
+        url = "https://github.com/JuliaBinaryWrappers/GCCBootstrapManual_jll.jl/releases/download/GCCBootstrapManual-v14.2.1/GCCBootstrapManual.v14.2.1.x86_64-linux-gnu-target_arch+aarch64-target_os+macos-target_os_version+20.0.0.tar.gz"
 
     [[builds.licenses]]
     filename = "COPYING"
@@ -183,18 +183,18 @@ src_version = "14.2.0"
     name = "gxx"
 
     [builds.auxilliary_artifacts.extract_log]
-    treehash = "sha1:0e0a8053a57f62197afb1bb7c7a7b7a9b748f334"
+    treehash = "sha1:8fcb1ce071225e8dde21228948cc27fcf7e9af72"
 
         [[builds.auxilliary_artifacts.extract_log.download_sources]]
-        tarball_hash = "sha256:427a197d28c60347b83999657f122607366a0fa9a56c2e68477b5e7eebdd2f44"
-        url = "https://github.com/JuliaBinaryWrappers/GCCBootstrapManual_jll.jl/releases/download/GCCBootstrapManual-v14.2.0/GCCBootstrapManual-extract_log.v14.2.0.x86_64-linux-gnu-target_arch+aarch64-target_os+macos-target_os_version+20.0.0.tar.gz"
+        tarball_hash = "sha256:44ad79191c6cdfffbc91e6de65dd2b5eb8e32f171a65e322b987178fc9714576"
+        url = "https://github.com/JuliaBinaryWrappers/GCCBootstrapManual_jll.jl/releases/download/GCCBootstrapManual-v14.2.1/GCCBootstrapManual-extract_log.v14.2.1.x86_64-linux-gnu-target_arch+aarch64-target_os+macos-target_os_version+20.0.0.tar.gz"
 
     [builds.auxilliary_artifacts.build_log]
-    treehash = "sha1:b9032fad48a76b4b1da8262d196f89da51b05c0a"
+    treehash = "sha1:7b0b725d6d1b1b28ab415f5441a365ca9ff1700c"
 
         [[builds.auxilliary_artifacts.build_log.download_sources]]
-        tarball_hash = "sha256:15155a9a465f95136e7b152e5afe5302e90a4cdb7ca5f967ee18625face17563"
-        url = "https://github.com/JuliaBinaryWrappers/GCCBootstrapManual_jll.jl/releases/download/GCCBootstrapManual-v14.2.0/GCCBootstrapManual-build_log.v14.2.0.x86_64-linux-gnu-target_arch+aarch64-target_os+macos-target_os_version+20.0.0.tar.gz"
+        tarball_hash = "sha256:e8e0a13d077369c81d6967f54f4802645bcfefbbb284b49af979f631d49cb77a"
+        url = "https://github.com/JuliaBinaryWrappers/GCCBootstrapManual_jll.jl/releases/download/GCCBootstrapManual-v14.2.1/GCCBootstrapManual-build_log.v14.2.1.x86_64-linux-gnu-target_arch+aarch64-target_os+macos-target_os_version+20.0.0.tar.gz"
 
     [[builds.sources]]
     treehash = "sha1:718f71ed32f37f63ae8504f17e495234947db7e9"
@@ -213,7 +213,7 @@ src_version = "14.2.0"
     url = "https://mirrors.kernel.org/gnu/gmp/gmp-6.2.1.tar.xz"
     [[builds.sources]]
     treehash = "sha1:439924a22046c39af298c1e18770338efc597578"
-    url = "/cache/build/yggy-amdci7-4/julialang/yggdrasil/G/GCCBootstrapManual/bundled/patches"
+    url = "/cache/build/yggy-amdci7-7/julialang/yggdrasil/G/GCCBootstrapManual/bundled/patches"
 
     [builds.callback_defs]
 [[builds]]
@@ -224,11 +224,11 @@ lazy = "false"
 src_version = "14.2.0"
 
     [builds.artifact]
-    treehash = "sha1:d73aecb1b77e57eb95e68b9206173a4314913861"
+    treehash = "sha1:1612e673ae3c56d3162fed1400b638b19df591e1"
 
         [[builds.artifact.download_sources]]
-        tarball_hash = "sha256:93efb39098234cb3989fe1c26189a6af5cb24a2b0e7b58b8beee8eaac7029759"
-        url = "https://github.com/JuliaBinaryWrappers/GCCBootstrapManual_jll.jl/releases/download/GCCBootstrapManual-v14.2.0/GCCBootstrapManual.v14.2.0.x86_64-linux-gnu-target_arch+x86_64-target_os+freebsd-target_os_version+14.1.0.tar.gz"
+        tarball_hash = "sha256:be9a4aba70fb8a17cf0243c29ea3de742a609d7061d0d4d77215151fb6337127"
+        url = "https://github.com/JuliaBinaryWrappers/GCCBootstrapManual_jll.jl/releases/download/GCCBootstrapManual-v14.2.1/GCCBootstrapManual.v14.2.1.x86_64-linux-gnu-target_arch+x86_64-target_os+freebsd-target_os_version+14.1.0.tar.gz"
 
     [[builds.licenses]]
     filename = "COPYING"
@@ -289,18 +289,18 @@ src_version = "14.2.0"
     name = "gxx"
 
     [builds.auxilliary_artifacts.extract_log]
-    treehash = "sha1:87cdce011b02e8b59140dabf6474dc6c027fb672"
+    treehash = "sha1:c9ebdda513f193034250b915ab41253e8069383f"
 
         [[builds.auxilliary_artifacts.extract_log.download_sources]]
-        tarball_hash = "sha256:2b3c0c8b23a53e14a17b06607ccb95d83a1b4c5664330c357f841aa30c9d27ae"
-        url = "https://github.com/JuliaBinaryWrappers/GCCBootstrapManual_jll.jl/releases/download/GCCBootstrapManual-v14.2.0/GCCBootstrapManual-extract_log.v14.2.0.x86_64-linux-gnu-target_arch+x86_64-target_os+freebsd-target_os_version+14.1.0.tar.gz"
+        tarball_hash = "sha256:d6243f8ff103ed879364f458f4de1b3594fcecbc0eb0301e0b3f631b19795c10"
+        url = "https://github.com/JuliaBinaryWrappers/GCCBootstrapManual_jll.jl/releases/download/GCCBootstrapManual-v14.2.1/GCCBootstrapManual-extract_log.v14.2.1.x86_64-linux-gnu-target_arch+x86_64-target_os+freebsd-target_os_version+14.1.0.tar.gz"
 
     [builds.auxilliary_artifacts.build_log]
-    treehash = "sha1:61ad5dd768a919848be5089234fadc8bc60137c4"
+    treehash = "sha1:b08bed940f0a4604afdc709b5442698c973ebdaa"
 
         [[builds.auxilliary_artifacts.build_log.download_sources]]
-        tarball_hash = "sha256:634f4e6e5db9824fed4296d55b361fc30b482f4c01c376676f76ec495c20b65c"
-        url = "https://github.com/JuliaBinaryWrappers/GCCBootstrapManual_jll.jl/releases/download/GCCBootstrapManual-v14.2.0/GCCBootstrapManual-build_log.v14.2.0.x86_64-linux-gnu-target_arch+x86_64-target_os+freebsd-target_os_version+14.1.0.tar.gz"
+        tarball_hash = "sha256:e87ddad9c81e10a6f84a8bad99f7a87d0a2effabf4691f4f91a652d719ca99ca"
+        url = "https://github.com/JuliaBinaryWrappers/GCCBootstrapManual_jll.jl/releases/download/GCCBootstrapManual-v14.2.1/GCCBootstrapManual-build_log.v14.2.1.x86_64-linux-gnu-target_arch+x86_64-target_os+freebsd-target_os_version+14.1.0.tar.gz"
 
     [[builds.sources]]
     treehash = "sha1:718f71ed32f37f63ae8504f17e495234947db7e9"
@@ -319,7 +319,7 @@ src_version = "14.2.0"
     url = "https://mirrors.kernel.org/gnu/gmp/gmp-6.2.1.tar.xz"
     [[builds.sources]]
     treehash = "sha1:439924a22046c39af298c1e18770338efc597578"
-    url = "/cache/build/yggy-amdci7-3/julialang/yggdrasil/G/GCCBootstrapManual/bundled/patches"
+    url = "/cache/build/yggy-amdci7-9/julialang/yggdrasil/G/GCCBootstrapManual/bundled/patches"
 
     [builds.callback_defs]
 [[builds]]
@@ -330,11 +330,11 @@ lazy = "false"
 src_version = "14.2.0"
 
     [builds.artifact]
-    treehash = "sha1:ccccb3e5f5f374ac876444f6fe89330becdc31b1"
+    treehash = "sha1:850c5f73342c237f0a59515c0b1a6a2134807dce"
 
         [[builds.artifact.download_sources]]
-        tarball_hash = "sha256:28800ad37229b044cf894355c871e50f3893976b288816c5f9909b9ea861d8d0"
-        url = "https://github.com/JuliaBinaryWrappers/GCCBootstrapManual_jll.jl/releases/download/GCCBootstrapManual-v14.2.0/GCCBootstrapManual.v14.2.0.x86_64-linux-gnu-target_arch+aarch64-target_os+freebsd-target_os_version+14.1.0.tar.gz"
+        tarball_hash = "sha256:2dd152ac4ef35b9d0dbd1bd4c2213de1b8b02513df9d95fbcd3a052d5e69dcfe"
+        url = "https://github.com/JuliaBinaryWrappers/GCCBootstrapManual_jll.jl/releases/download/GCCBootstrapManual-v14.2.1/GCCBootstrapManual.v14.2.1.x86_64-linux-gnu-target_arch+aarch64-target_os+freebsd-target_os_version+14.1.0.tar.gz"
 
     [[builds.licenses]]
     filename = "COPYING"
@@ -395,18 +395,18 @@ src_version = "14.2.0"
     name = "gxx"
 
     [builds.auxilliary_artifacts.extract_log]
-    treehash = "sha1:b95053bf18306bc22fcbbae891d219e1bc2ce031"
+    treehash = "sha1:b6efdee0357c7ac95d69aeb2ecccddc1ecf0d893"
 
         [[builds.auxilliary_artifacts.extract_log.download_sources]]
-        tarball_hash = "sha256:645dd0f776e2fba69036883926cd698330deb2877a817b802d77c0dd6bd52525"
-        url = "https://github.com/JuliaBinaryWrappers/GCCBootstrapManual_jll.jl/releases/download/GCCBootstrapManual-v14.2.0/GCCBootstrapManual-extract_log.v14.2.0.x86_64-linux-gnu-target_arch+aarch64-target_os+freebsd-target_os_version+14.1.0.tar.gz"
+        tarball_hash = "sha256:e953dbd2f6d8b17cd3b7ccb87b8f5e861582090106ea4a40a104576bd3f42c68"
+        url = "https://github.com/JuliaBinaryWrappers/GCCBootstrapManual_jll.jl/releases/download/GCCBootstrapManual-v14.2.1/GCCBootstrapManual-extract_log.v14.2.1.x86_64-linux-gnu-target_arch+aarch64-target_os+freebsd-target_os_version+14.1.0.tar.gz"
 
     [builds.auxilliary_artifacts.build_log]
-    treehash = "sha1:8204652ee077dc0b1add389b11fb43697167693a"
+    treehash = "sha1:a90c8a2ccd3b8831b5abf24e1fdd52597ff9d442"
 
         [[builds.auxilliary_artifacts.build_log.download_sources]]
-        tarball_hash = "sha256:1c5fdb516122228d0927e0da9b71418e000626ffff524070ff3cc90a2b6e9089"
-        url = "https://github.com/JuliaBinaryWrappers/GCCBootstrapManual_jll.jl/releases/download/GCCBootstrapManual-v14.2.0/GCCBootstrapManual-build_log.v14.2.0.x86_64-linux-gnu-target_arch+aarch64-target_os+freebsd-target_os_version+14.1.0.tar.gz"
+        tarball_hash = "sha256:c3b9b05782d897d757c7cc9619c4d886b2fcdf6137e178dee3dda09fb25ed039"
+        url = "https://github.com/JuliaBinaryWrappers/GCCBootstrapManual_jll.jl/releases/download/GCCBootstrapManual-v14.2.1/GCCBootstrapManual-build_log.v14.2.1.x86_64-linux-gnu-target_arch+aarch64-target_os+freebsd-target_os_version+14.1.0.tar.gz"
 
     [[builds.sources]]
     treehash = "sha1:718f71ed32f37f63ae8504f17e495234947db7e9"
@@ -425,6 +425,6 @@ src_version = "14.2.0"
     url = "https://mirrors.kernel.org/gnu/gmp/gmp-6.2.1.tar.xz"
     [[builds.sources]]
     treehash = "sha1:439924a22046c39af298c1e18770338efc597578"
-    url = "/cache/build/yggy-amdci7-1/julialang/yggdrasil/G/GCCBootstrapManual/bundled/patches"
+    url = "/cache/build/yggy-amdci7-8/julialang/yggdrasil/G/GCCBootstrapManual/bundled/patches"
 
     [builds.callback_defs]
